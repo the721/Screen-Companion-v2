@@ -1,0 +1,4 @@
+-keep class com.screencompanions.app.ui.MainActivity { *; }
+-keep class com.screencompanions.app.service.CompanionAccessibilityService { *; }
+-keep class com.screencompanions.app.ui.QuickPauseTileService { *; }
+-dontwarn kotlinx.coroutines.**

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screen Companions</string>
+    <string name="accessibility_service_label">Screen Companions Overlay</string>
+    <string name="accessibility_service_summary">Draws passthrough screen companions and detects Home Screen icon ledges</string>
+    <string name="accessibility_service_description">Allows your screen companions to walk across your screen without blocking taps, detect Home Screen shortcut ledges for climbing and jumping, and hide automatically during full-screen apps or videos. 100% offline with zero internet permissions.</string>
+    <string name="quick_tile_label">Screen Buddies</string>
+</resources>
